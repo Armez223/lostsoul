@@ -1,0 +1,39 @@
+LOSTSOUL — คู่มือติดตั้งเว็บไซต์
+
+ไฟล์หลัก:
+- index.html
+- style.css
+- app.js
+
+1. GitHub
+- แตก ZIP นี้ก่อน
+- เข้า Repository lostsou-store
+- Add file > Upload files
+- อัปโหลด index.html, style.css, app.js และ SETUP.txt ไว้ระดับบนสุด (root)
+- Commit changes
+- หากมีไฟล์จากเวอร์ชันเก่า index.html/style.css/app.js ให้แทนที่ด้วยไฟล์ชุดใหม่นี้
+
+2. Vercel
+- เข้า https://vercel.com/ และ Sign up ด้วย GitHub
+- Add New > Project > เลือก Repository
+- Framework Preset: Other
+- Build Command / Output Directory เว้นว่าง
+- Deploy
+
+3. Supabase (เปิดสมัครสมาชิก/เข้าสู่ระบบ)
+- สร้าง project ที่ https://supabase.com/
+- Project Settings > API > คัดลอก Project URL และ anon/public key
+- เปิด app.js ด้วย Notepad หรือ VS Code
+- แทนที่ PASTE_SUPABASE_URL และ PASTE_SUPABASE_ANON_KEY ด้วยค่าจริง
+- ใช้ anon/public key เท่านั้น ห้ามใส่ service_role key
+- อัปโหลด app.js ที่แก้แล้วขึ้น GitHub อีกครั้ง
+- Supabase > Authentication > URL Configuration
+- Site URL ใส่ URL จาก Vercel และเพิ่มใน Redirect URLs
+- ทดลองสมัครสมาชิกด้วยอีเมล
+
+ข้อควรทราบ:
+- สินค้าทั้ง 8 รายการเป็นข้อมูลตัวอย่าง แก้ชื่อ/ราคาได้ใน products ใน app.js
+- ภาพสินค้าในเวอร์ชันนี้เป็นกราฟิกตัวอักษร placeholder ต้องเปลี่ยนเป็นรูปสินค้าจริงก่อนเปิดขาย
+- ตะกร้าเก็บใน localStorage ของเครื่องผู้ใช้
+- ปุ่ม checkout ยังไม่รับชำระเงินและไม่สร้างคำสั่งซื้อจริง
+- ก่อนเปิดร้านจริง ควรเพิ่มระบบออเดอร์, สต็อก, หลังบ้าน และช่องทางชำระเงินที่ตรวจสอบได้

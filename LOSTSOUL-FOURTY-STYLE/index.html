@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><title>LOSTSOUL — Official Store</title>
+<meta name="description" content="LOSTSOUL Official Online Store">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div class="announcement">WELCOME TO LOSTSOUL OFFICIAL STORE <span>•</span> ช้อปง่าย ปลอดภัย ตลอด 24 ชั่วโมง</div>
+<header class="header">
+ <button class="mobile-menu" id="mobileMenu" aria-label="เปิดเมนู">☰</button>
+ <a class="logo" href="#"><span class="logo-mark">L</span><span>LOST<span class="logo-light">SOUL</span><small>OFFICIAL STORE</small></span></a>
+ <nav id="nav"><a href="#home">หน้าหลัก</a><a href="#categories">หมวดหมู่สินค้า</a><a href="#products">สินค้าทั้งหมด</a><a href="#how">วิธีสั่งซื้อ</a></nav>
+ <div class="head-actions"><button id="searchToggle" class="head-icon" aria-label="ค้นหา">⌕</button><button id="accountBtn" class="head-icon account">♙ <span>บัญชี</span></button><button id="cartBtn" class="head-icon cart">ตะกร้า <b id="cartCount">0</b></button></div>
+</header>
+<div class="search-bar" id="searchBar"><input id="searchInput" placeholder="ค้นหาสินค้าที่ต้องการ..."><button id="searchGo">ค้นหา</button></div>
+<main id="home">
+<section class="hero">
+ <div class="hero-copy"><p class="kicker">LOSTSOUL OFFICIAL STORE</p><h1>SHOP YOUR<br><span>OWN STYLE.</span></h1><p>ค้นพบไอเทมที่ใช่ ในสไตล์ที่เป็นคุณ<br>เลือกช้อปสินค้าใหม่และสินค้าขายดีได้ที่ LOSTSOUL</p><a href="#products" class="black-btn">เลือกซื้อสินค้า <span>→</span></a></div>
+ <div class="hero-image"><div class="hero-image-inner"><span class="hero-stamp">LS<br>DROP<br>2026</span><div class="hero-typography">LOST<br>SOUL<span>.</span></div><div class="hero-bottom">THE OFFICIAL STORE / EST. 2026</div></div></div>
+</section>
+<div class="benefits"><div><b>01</b><span><strong>ช้อปง่าย</strong><small>เลือกสินค้าได้ตลอด 24 ชั่วโมง</small></span></div><div><b>02</b><span><strong>อัปเดตสินค้า</strong><small>พบกับสินค้าใหม่อย่างสม่ำเสมอ</small></span></div><div><b>03</b><span><strong>ดูแลทุกคำสั่งซื้อ</strong><small>ติดต่อร้านค้าเพื่อรับความช่วยเหลือ</small></span></div></div>
+<section class="section" id="categories"><div class="section-title"><div><small>SHOP BY CATEGORY</small><h2>เลือกช้อปตามหมวดหมู่</h2></div><a href="#products">ดูสินค้าทั้งหมด →</a></div><div class="category-grid">
+<button class="category-card cat-one" data-category="fashion"><span>01 / FASHION</span><strong>แฟชั่น</strong><i>เลือกชม →</i></button>
+<button class="category-card cat-two" data-category="accessory"><span>02 / ACCESSORIES</span><strong>แอ็กเซสซอรี</strong><i>เลือกชม →</i></button>
+<button class="category-card cat-three" data-category="digital"><span>03 / DIGITAL</span><strong>ดิจิทัล</strong><i>เลือกชม →</i></button></div></section>
+<section class="section products-section" id="products"><div class="section-title"><div><small>OUR COLLECTION</small><h2>สินค้าทั้งหมด</h2></div><span class="result-count" id="resultCount">แสดงสินค้าทั้งหมด</span></div>
+<div class="toolbar"><div class="filters"><button class="filter active" data-filter="all">ทั้งหมด</button><button class="filter" data-filter="fashion">แฟชั่น</button><button class="filter" data-filter="accessory">แอ็กเซสซอรี</button><button class="filter" data-filter="digital">ดิจิทัล</button></div><select id="sortSelect" aria-label="เรียงสินค้า"><option value="default">เรียงตามค่าเริ่มต้น</option><option value="low">ราคาต่ำไปสูง</option><option value="high">ราคาสูงไปต่ำ</option></select></div>
+<div class="product-grid" id="productGrid"></div>
+</section>
+<section class="how section" id="how"><div><small>HOW TO ORDER</small><h2>สั่งซื้อได้ง่าย ๆ<br>ในไม่กี่ขั้นตอน</h2></div><div class="steps"><article><b>01</b><strong>เลือกสินค้า</strong><p>เลือกชมสินค้าและเพิ่มลงตะกร้า</p></article><article><b>02</b><strong>ตรวจสอบรายการ</strong><p>ตรวจสอบจำนวนและยอดรวมก่อนสั่งซื้อ</p></article><article><b>03</b><strong>ติดต่อร้านค้า</strong><p>ส่งรายการสั่งซื้อเพื่อให้ร้านยืนยันรายละเอียด</p></article></div></section>
+</main>
+<footer><a class="logo" href="#"><span class="logo-mark">L</span><span>LOST<span class="logo-light">SOUL</span><small>OFFICIAL STORE</small></span></a><p>© 2026 LOSTSOUL. ALL RIGHTS RESERVED.</p><a href="mailto:hello@lostsoul.store">ติดต่อร้านค้า ↗</a></footer>
+
+<div class="modal-bg" id="authModal"><section class="modal"><button class="x" data-close="authModal">×</button><p class="kicker">LOSTSOUL MEMBER</p><h2 id="authTitle">เข้าสู่ระบบ</h2><p class="sub" id="authSub">เข้าสู่ระบบเพื่อใช้งานบัญชีสมาชิก</p><div class="tabs"><button class="tab active" data-mode="login">เข้าสู่ระบบ</button><button class="tab" data-mode="signup">สมัครสมาชิก</button></div><form id="authForm"><label id="nameWrap" class="hide">ชื่อที่แสดง<input id="displayName" placeholder="ชื่อของคุณ"></label><label>อีเมล<input id="email" type="email" required placeholder="name@email.com"></label><label>รหัสผ่าน<input id="password" type="password" minlength="6" required placeholder="อย่างน้อย 6 ตัวอักษร"></label><button class="black-btn wide" id="authSubmit">เข้าสู่ระบบ →</button></form><p id="authMsg" class="message"></p><small class="fine">ระบบสมาชิกจะใช้งานได้หลังเชื่อมต่อ Supabase ตามคู่มือ SETUP.txt</small></section></div>
+<div class="drawer-bg" id="drawerBg"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h2>ตะกร้าสินค้า</h2><button class="x" id="closeCart">×</button></div><div id="cartItems" class="cart-items"></div><div class="drawer-total"><span>ยอดรวม</span><b id="cartTotal">฿0</b></div><button class="black-btn wide" id="checkout">ส่งรายการสั่งซื้อ →</button><small class="fine">เวอร์ชันเริ่มต้นยังไม่เชื่อมระบบชำระเงินออนไลน์ ร้านค้าจะยืนยันคำสั่งซื้ออีกครั้ง</small></aside>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
